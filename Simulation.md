@@ -1,0 +1,48 @@
+# Simulation
+
+## Time
+
+The sim only knows **ticks**; one tick is one hour. The speed buttons just run more ticks per real second, so a
+seeded run is identical at any speed. Planets orbit and rotate from the tick; settlements have day and night and
+lit windows from the tick.
+
+## Towns
+
+A settlement district is a 64x64 grid, generated from the seed and the settlement's size and population:
+
+| Style | Typical size | Shape |
+|---|---|---|
+| Crossroads village | small | a crossroads and a few lanes |
+| Organic | small to large | a meandering main road with lanes growing off it |
+| Street grid | medium to large | avenues and streets at irregular spacing |
+| Ring and spoke | medium to large | rings around the hall, spokes out from it |
+
+Every district has a plaza and hall at the centre. Temperate worlds sometimes have a river, and roads cross it as
+bridges. Buildings of different footprints are packed along the streets, densest near the centre, with gardens
+inside the town and fields outside. The style comes from the seed; skins and packs only change how it looks.
+
+![A ring-and-spoke town with a river](images/05-town-radial.png)
+
+## People
+
+People are generated from the seed, then live from the tick:
+
+- **Aging:** age follows the tick (one year is 8,760 ticks).
+- **Births:** a woman aged 18 to 49 and an eligible man (18 to 70, not a recorded relative) in the same building.
+  Fertility varies per person, births are spaced 9 to 25 months apart, and about 2% are twins.
+- **Deaths:** a chance that rises with age, scaled by each person's frailty. Infants are at extra risk, and about 6%
+  of years are epidemic or famine years.
+- **Moving out:** 18 to 30 year olds leave the family home, preferring a household with someone they could pair
+  with. Partners sometimes move in from outside the district.
+- **Identity:** a person's path is the dwelling they started in, so moving house never breaks a link to them.
+
+Districts are **folded forward** when you look at them: the first time you open one at tick 100,000 it is
+simulated week by week from tick 0 (a few milliseconds), then advanced live while you watch. Looking late gives
+exactly the same world as watching all along, and the same seed gives the same world in any browser.
+
+![A person with parents, children and a home](images/07-person-record.png)
+
+## Not simulated yet
+
+People moving between settlements, buildings and settlements appearing over time, an economy, and anything outside
+the district you are watching beyond its random events. See `ROADMAP.md`.
