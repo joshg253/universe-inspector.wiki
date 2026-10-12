@@ -33,7 +33,11 @@ People are generated from the seed, then live from the tick:
 - **Deaths:** a chance that rises with age, scaled by each person's frailty. Infants are at extra risk, and about 6%
   of years are epidemic or famine years.
 - **Moving out:** 18 to 30 year olds leave the family home, preferring a household with someone they could pair
-  with. Partners sometimes move in from outside the district.
+  with. Nobody leaves behind their own children under 18. Partners sometimes move in from outside the district.
+- **New households:** young couples found a household in a vacant home, and now and then a household (a single adult,
+  a couple, or a couple with children) arrives from outside and takes one. The more homes stand empty, the likelier
+  it is, and a district that has outgrown its starting population births and receives fewer, so a district settles
+  near its starting size instead of emptying out or running away.
 - **Identity:** a person's path is the dwelling they started in, so moving house never breaks a link to them.
 
 Districts are **folded forward** when you look at them: the first time you open one at tick 100,000 it is
