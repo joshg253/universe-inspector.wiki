@@ -38,6 +38,11 @@ People are generated from the seed, then live from the tick:
   a couple, or a couple with children) arrives from outside and takes one. The more homes stand empty, the likelier
   it is, and a district that has outgrown its starting population births and receives fewer, so a district settles
   near its starting size instead of emptying out or running away.
+- **Room:** a building holds at most 2 people plus one per two cells of footprint (3 for a small shed up to 10),
+  and that limits births, moves and arriving households. A full home pushes its grown children out faster, and a
+  home that stays full for a quarter takes one more cell of free ground beside it (never road, water, the plaza,
+  or touching another building), up to 16 cells, so the map shows homes growing, and not always as rectangles. The record shows
+  "Room for".
 - **Starting households:** at tick 0 a home holds a household, not random strangers: a couple with children, a single
   parent, an older parent with grown children, a step-parent family, three generations, or housemates. Parents are only recorded when they
   live in the same home (nobody has ancestors from before tick 0), and each was an adult when their children were

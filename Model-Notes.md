@@ -17,6 +17,9 @@ this page changes with it. Sources are named from memory; check them before quot
 | Leaving home | 18 to 30, 0.5 per year; prefer a home with someone they could pair with (80%) | observation | Young adults leave the parental home; Lee-style "choose where there is a match" |
 | New households | 60% of leavers found one with a peer under 35 in a vacant home | stand-in | |
 | Arriving households | 0.012 per vacant home per year, single, couple, or couple with 1 to 3 children | stand-in | Crowding feedback keeps a district near its starting size |
+| Capacity of a building | `min(10, 2 + floor(area / 2))` people: 3 for a 2x1 up to 8 for a 4x3; births, moves and arrivals stop at it | stand-in | Floor-area-per-person standards (crowding is judged as people per room or per floor area); the constants are made up |
+| Crowding pushes out | a grown child in a full home leaves 4x as fast | stand-in | Housing stress as a push factor in Lee's push-pull |
+| Home extension | a home full for 13 weeks in a row gains one cell of free ground that touches it (not road, water, plaza, or beside any other building), up to 16 cells (where capacity tops out); shapes can be bent. Room is one place per two cells, so every second cell adds one | stand-in | Incremental self-build housing; no cost, no tenure yet |
 | No kin pairing | no parent, child, or sibling as a pair | observation | Incest avoidance; only recorded kin are known |
 
 ## Households at tick 0 (`SiteLife.populate`)
@@ -50,6 +53,6 @@ at each birth, and the mother under 50. Works and the hall have no residents; sh
 
 ## Not modeled yet (see `ROADMAP.md`)
 
-Capacity by building size, crowding pushing people out, units per building, ages and what gets built (Childe,
+Units per building, homelessness, ages and what gets built (Childe,
 Service, Forrester-style stocks and flows), migration (Lee's push-pull, gravity), settlement sizes (Zipf rank-size,
 Christaller), ownership, rent and eviction.
