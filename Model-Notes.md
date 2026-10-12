@@ -1,0 +1,55 @@
+# Model notes
+
+Where each rule in the simulation comes from, and what was simplified. A rule is either **sourced** (a published
+model it follows, named in the "Source" column), an **observation** (something we saw in real life or in games and
+chose to keep), or a **stand-in** (a placeholder with a tuned constant that should be replaced). When a rule changes,
+this page changes with it. Sources are named from memory; check them before quoting.
+
+## People (`core/life.ts`)
+
+| Rule | Value | Kind | Source or note |
+|---|---|---|---|
+| Mortality by age | `(0.001 + infant 0.03 + 1.2e-7 * age^3) / 52` per week, times frailty 0.4 to 1.6 | stand-in | Gompertz-Makeham shape (a constant plus an age-growing term); a cubic here instead of an exponential, no life table fitted |
+| Epidemic and famine years | about 6% of years, deaths x3, births x0.7 | observation | Pre-modern mortality came in crisis years, not a smooth rate |
+| Birth rate | 0.12 per fertile woman per year, 0.4 to 1.8x her own fertility, about 1 in 12 infertile | stand-in | Natural-fertility schedules (Hutterite-type upper bounds are much higher; tuned so districts stay level) |
+| Fertile window | women 18 to 49, men 18 to 70 | observation | Hard cutoffs instead of a fertility curve |
+| Birth spacing | rest 9 to 25 months, twins about 2% | observation | Roughly natural birth intervals; twin rate close to real |
+| Leaving home | 18 to 30, 0.5 per year; prefer a home with someone they could pair with (80%) | observation | Young adults leave the parental home; Lee-style "choose where there is a match" |
+| New households | 60% of leavers found one with a peer under 35 in a vacant home | stand-in | |
+| Arriving households | 0.012 per vacant home per year, single, couple, or couple with 1 to 3 children | stand-in | Crowding feedback keeps a district near its starting size |
+| No kin pairing | no parent, child, or sibling as a pair | observation | Incest avoidance; only recorded kin are known |
+
+## Households at tick 0 (`SiteLife.populate`)
+
+| Shape | Share of homes with 2+ | Source or note |
+|---|---|---|
+| Couple, with or without children (20% of those with children are step-families) | about 70% | Laslett's "simple family household" |
+| Single parent with children, or an older parent with grown children | about 20%; 5% of homes with 4+ people are three generations (a grandparent, their daughter and her children) | Laslett's "simple family" (one parent) and "extended" |
+| Housemates, unrelated adults | about 10% | Laslett's "no family" |
+| One person | by headcount | Laslett's "solitary" |
+
+Parents are recorded only when they live in the same home (no ancestors before tick 0). Every parent was an adult
+at each birth, and the mother under 50. Works and the hall have no residents; shops hold the keeper's household.
+
+## Towns (`core/town.ts`)
+
+| Rule | Note |
+|---|---|
+| Shops near the centre, works toward the edge | Burgess-style zones, cheap version |
+| Dense near the centre, gardens inside, fields outside | von Thunen-like land use by distance |
+| Four street styles from the seed | Observation; no model behind the choice |
+
+## Planets (`core/generate.ts`)
+
+| Rule | Value | Kind | Source or note |
+|---|---|---|---|
+| Orbital period | `standard year x (orbit/50)^1.5 / sqrt(star mass)`; star mass dim 0.6, mid 1, bright 1.7 | sourced | Kepler's third law; orbit in map units, 50 around a mass-1 star is a year |
+| Spin | 85% 10 to 40 h; 15% 120 to 3000 h; 8% retrograde; nudged away from the orbit period | stand-in | Rotation periods vary widely (Venus is slow and retrograde); no model behind the shares |
+| Solar day | `1 / abs(1/spin - 1/period)` | sourced | Sunrise to sunrise from spin and orbit; can exceed the year |
+| Orbits | circular and coplanar | stand-in | Eccentricity and inclination are planned |
+
+## Not modeled yet (see `ROADMAP.md`)
+
+Capacity by building size, crowding pushing people out, units per building, ages and what gets built (Childe,
+Service, Forrester-style stocks and flows), migration (Lee's push-pull, gravity), settlement sizes (Zipf rank-size,
+Christaller), ownership, rent and eviction.

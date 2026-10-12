@@ -38,6 +38,11 @@ People are generated from the seed, then live from the tick:
   a couple, or a couple with children) arrives from outside and takes one. The more homes stand empty, the likelier
   it is, and a district that has outgrown its starting population births and receives fewer, so a district settles
   near its starting size instead of emptying out or running away.
+- **Starting households:** at tick 0 a home holds a household, not random strangers: a couple with children, a single
+  parent, an older parent with grown children, a step-parent family, three generations, or housemates. Parents are only recorded when they
+  live in the same home (nobody has ancestors from before tick 0), and each was an adult when their children were
+  born. The residents list shows each couple with their children indented beneath them (the other parent is marked +, and the
+  family name is left off when it is the household's).
 - **Identity:** a person's path is the dwelling they started in, so moving house never breaks a link to them.
 
 Districts are **folded forward** when you look at them: the first time you open one at tick 100,000 it is

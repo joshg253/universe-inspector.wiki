@@ -14,7 +14,7 @@ settlement to see its district, and a dwelling or person to open their record. B
 
 - Click selects, double-click zooms in (or opens a record). Drag pans, wheel zooms. Click empty map to deselect;
   Results then describes the thing you are looking at.
-- Space pause/resume (at 1x), `.` step, Backspace zoom out, `i` inspect the selection.
+- Space pause/resume (at the first speed), `.` step, Backspace zoom out, `i` inspect the selection.
 - The zoom, inspect, step and speed buttons stay visible under every tab.
 - Drag the splitter between the left panel and the map to resize; double-click it to reset.
 
@@ -22,7 +22,8 @@ settlement to see its district, and a dwelling or person to open their record. B
 
 - **Status:** what is in view, with counts and the clock.
 - **Results:** the record of the selection (or of the current view). Settlements and dwellings have charts of
-  population over time; people link to their mother, father, children and home.
+  population over time (a stat with a graph, shown underlined, switches the graph when you click it; the time axis
+  has dashed marks at round days or years); people link to their mother, father, children and home.
 - **Record:** the event log (births, deaths, arrivals and other happenings in the system you watch).
 - **Settings:** skin, content pack, and optional feature sets.
 
@@ -30,8 +31,22 @@ settlement to see its district, and a dwelling or person to open their record. B
 
 ## Speeds
 
-Speeds are sim hours per real second: **1x** (an hour/s), **24x** (a day/s), **168x** (a week/s), **720x**
-(30 days/s), **8760x** (a year/s). Step always advances one tick (one hour).
+The speed buttons run the clock continuously. Each zoom level has its own five speeds, so an hour per second is not
+shown across a universe where nothing would move; they all sit on one ladder (hour, day, week, month, year, then by
+tens up to 10,000 years). `❚❚` pauses, the last button is **MAX**; hover a button for its exact rate.
+
+| Level | `▶` | `▶▶` | `▶▶▶` | `▶▶▶▶` | MAX |
+|---|---|---|---|---|---|
+| Universe | 1 year | 10 years | 100 years | 1,000 years | 10,000 years |
+| System | 1 week | 1 month | 1 year | 10 years | 100 years |
+| Planet | 1 day | 1 week | 1 month | 1 year | 10 years |
+| Settlement | 1 hour | 1 day | 1 week | 1 month | 1 year |
+
+(all per real second). Step advances by the **Step size** chosen next to it: 1 hour, 1 day, 1 week, 1 month, 1 year, 10, 100 or 1,000 years. The size is
+remembered per zoom level, starting at a year for the universe, a week for a system, a day for a planet and an hour for a
+settlement. A long step jumps the
+clock and folds the watched district's weeks (a century takes under a tenth of a second), so the people are exactly where
+stepping tick by tick would leave them; only the per-hour background events of the skipped span are not generated.
 
 ## Start menu and New universe
 

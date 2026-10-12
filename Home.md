@@ -12,6 +12,7 @@ planet to a settlement district, open the record of a person, and watch people a
 | [Using the inspector](Using-the-Inspector) | Controls, panels, speeds, the Start menu, state in the URL |
 | [Skins](Skins) | The nine window skins, oldest first |
 | [Simulation](Simulation) | Time, towns, and how people live, move and die |
+| [Model notes](Model-Notes) | Where each rule comes from (published model, observation, or stand-in) |
 | [Architecture](Architecture) | Layers, paths, determinism, what each folder is for |
 | [Development](Development) | Setup, checks, CI, screenshots, signing, adding things |
 
