@@ -8,7 +8,8 @@ lit windows from the tick.
 
 ## Towns
 
-A settlement district is a 64x64 grid, generated from the seed and the settlement's size and population:
+A settlement district is a 64x64 grid, generated from the seed and the settlement's size. The size picks the layout; the
+population shown is the people the district holds, the same number on the planet list, the record and the map:
 
 | Style | Typical size | Shape |
 |---|---|---|

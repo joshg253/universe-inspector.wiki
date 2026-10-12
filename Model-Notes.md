@@ -20,6 +20,7 @@ this page changes with it. Sources are named from memory; check them before quot
 | Capacity of a building | `min(10, 2 + floor(area / 2))` people: 3 for a 2x1 up to 8 for a 4x3; births, moves and arrivals stop at it | stand-in | Floor-area-per-person standards (crowding is judged as people per room or per floor area); the constants are made up |
 | Crowding pushes out | a grown child in a full home leaves 4x as fast | stand-in | Housing stress as a push factor in Lee's push-pull |
 | Home extension | a home full for 13 weeks in a row gains one cell of free ground that touches it (not road, water, plaza, or beside any other building), up to 16 cells (where capacity tops out); shapes can be bent. Room is one place per two cells, so every second cell adds one | stand-in | Incremental self-build housing; no cost, no tenure yet |
+| Settlement population | the people its district holds at tick 0 (every home's and shop's residents), then the living count; the generated size (10^1.6 to 10^3.9) only picks the layout and the size label | stand-in | A district is a bounded sample (64x64 cells, at most 10 per building), so a settlement is as large as the people modeled in it |
 | No kin pairing | no parent, child, or sibling as a pair | observation | Incest avoidance; only recorded kin are known |
 
 ## Households at tick 0 (`SiteLife.populate`)
