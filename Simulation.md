@@ -20,7 +20,9 @@ population shown is the people the district holds, the same number on the planet
 
 Every district has a plaza and hall at the centre. Temperate worlds sometimes have a river, and roads cross it as
 bridges. Buildings of different footprints are packed along the streets, densest near the centre, with gardens
-inside the town and fields outside. The style comes from the seed; skins and packs only change how it looks.
+inside the town and fields outside. Every building has an entrance (a light mark on the edge that faces the plaza or a
+street); a building with no street beside it gets a footpath, a short run of road cells, to the nearest street, across the
+river on a bridge if it must (a building nothing can reach is not built). The style comes from the seed; skins and packs only change how it looks.
 
 ![A ring-and-spoke town with a river](images/05-town-radial.png)
 
@@ -43,7 +45,7 @@ People are generated from the seed, then live from the tick:
   and that limits births, moves and arriving households. A full home pushes its grown children out faster, and a
   home that stays full for a quarter takes one more cell of free ground beside it (never road, water, the plaza,
   or touching another building), up to 16 cells, so the map shows homes growing, and not always as rectangles (no
-  holes: corners and notches fill first). The record shows "Room for".
+  holes: a home that has grown finishes the notches in its outline and stays close to a rectangle). The record shows "Room for".
 - **Starting households:** at tick 0 a home holds a household, not random strangers: a couple with children, a single
   parent, an older parent with grown children, a step-parent family, three generations, or housemates. Parents are only recorded when they
   live in the same home (nobody has ancestors from before tick 0), and each was an adult when their children were

@@ -19,7 +19,7 @@ this page changes with it. Sources are named from memory; check them before quot
 | Arriving households | 0.012 per vacant home per year, single, couple, or couple with 1 to 3 children | stand-in | Crowding feedback keeps a district near its starting size |
 | Capacity of a building | `min(10, 2 + floor(area / 2))` people: 3 for a 2x1 up to 8 for a 4x3; births, moves and arrivals stop at it | stand-in | Floor-area-per-person standards (crowding is judged as people per room or per floor area); the constants are made up |
 | Crowding pushes out | a grown child in a full home leaves 4x as fast | stand-in | Housing stress as a push factor in Lee's push-pull |
-| Home extension | a home full for 13 weeks in a row gains one cell of free ground that touches it (not road, water, plaza, or beside any other building), up to 16 cells (where capacity tops out); shapes can be bent but never leave a pocket (an outside cell closed in on three sides), and a cell that fills a corner or notch is taken before one that extends a side. Room is one place per two cells, so every second cell adds one | stand-in | Incremental self-build housing; no cost, no tenure yet |
+| Home extension | a home full for 13 weeks in a row gains one cell of free ground that touches it (not road, water, plaza, or beside any other building), up to 16 cells (where capacity tops out); the shape stays compact: a cell that would close an open cell in on three sides (by the home or another building) is never taken, a cell inside the home's bounding box (a notch) is taken first, otherwise the one that leaves the box most square; a home that has grown fills the notches of its outline at one cell per 4 weeks, full or not. Room is one place per two cells, so every second cell adds one | stand-in | Incremental self-build housing; no cost, no tenure yet |
 | Settlement population | the people its district holds at tick 0 (every home's and shop's residents), then the living count; the generated size (10^1.6 to 10^3.9) only picks the layout and the size label | stand-in | A district is a bounded sample (64x64 cells, at most 10 per building), so a settlement is as large as the people modeled in it |
 | No kin pairing | no parent, child, or sibling as a pair | observation | Incest avoidance; only recorded kin are known |
 
@@ -42,6 +42,7 @@ at each birth, and the mother under 50. Works and the hall have no residents; sh
 | Shops near the centre, works toward the edge | Burgess-style zones, cheap version |
 | Dense near the centre, gardens inside, fields outside | von Thunen-like land use by distance |
 | Four street styles from the seed | Observation; no model behind the choice |
+| Every building has a street at its door | Stand-in for access: the door faces the plaza, else a road; a building with no street beside it gets the shortest run of free cells (at most 40, over land first, else a bridge) to the nearest street; one nothing can reach (about 1 in 12,000) is not built, so later indexes in that district shift |
 
 ## Planets (`core/generate.ts`)
 
