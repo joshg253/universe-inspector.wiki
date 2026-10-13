@@ -19,10 +19,11 @@ population shown is the people the district holds, the same number on the planet
 | Ring and spoke | medium to large | rings around the hall, spokes out from it |
 
 Every district has a plaza and hall at the centre. Temperate worlds sometimes have a river, and roads cross it as
-bridges. Buildings of different footprints are packed along the streets, densest near the centre, with gardens
-inside the town and fields outside. Every building has an entrance (a light mark on the edge that faces the plaza or a
-street); a building with no street beside it gets a footpath, a short run of road cells, to the nearest street, across the
-river on a bridge if it must (a building nothing can reach is not built). The style comes from the seed; skins and packs only change how it looks.
+bridges. Nearly all of the district is divided into plots, drawn as faint dashed edges: tiny downtown, larger toward the edge, huge in
+the country. A building stands in each of most town plots, and a few huge plots hold a farmstead. Some plots are cleared
+and built on only years later, so a town fills in over centuries. Every building has an entrance (a light mark on the
+edge that faces the plaza or a street); a building with no street beside it gets a footpath, a lighter track, to the
+nearest street, across the river on a bridge if it must (a building nothing can reach is not built). The style comes from the seed; skins and packs only change how it looks.
 
 ![A ring-and-spoke town with a river](images/05-town-radial.png)
 
