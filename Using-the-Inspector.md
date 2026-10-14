@@ -14,16 +14,25 @@ settlement to see its district, and a dwelling or person to open their record. B
 
 - Click selects, double-click zooms in (or opens a record). Drag pans, wheel zooms. Click empty map to deselect;
   Results then describes the thing you are looking at.
-- Space pause/resume (at the first speed), `.` step, Backspace zoom out, `i` inspect the selection.
+- Space pause/resume (at the first speed), `.` step, Backspace zoom out, `i` inspect the selection, Left and Right
+  select the previous or next item at this level (the picker at the top of Status does the same), Enter zooms in.
+- **Year** and the slider under the speed buttons jump to any year, or scrub back and forward through what has run;
+  going back refolds the district from the start, so it shows exactly what watching would have.
+- Hovering a building or a settlement shows a card (kind, size, residents, when it was built). The structure list sorts
+  by Name or State when you click a column header; the Record tab's event log can show one kind of event only. The seed,
+  view and selection are kept in the address bar, so a reload or a shared link opens the same place (not the same time: use the Year field).
+- A settlement's Results also show its age-and-sex pyramid.
+- A district map has a color legend in its corner. On a narrow screen (a phone) the map comes first, the controls below.
 - The zoom, inspect, step and speed buttons stay visible under every tab.
 - Drag the splitter between the left panel and the map to resize; double-click it to reset.
 
 ## Panels
 
 - **Status:** what is in view, with counts and the clock.
-- **Results:** the record of the selection (or of the current view). Settlements and dwellings have charts of
-  population over time (a stat with a graph, shown underlined, switches the graph when you click it; the time axis
-  has dashed marks at round days or years); people link to their mother, father, children and home.
+- **Results:** the record of the selection (or of the current view). A settlement has graphs of population, dwellings,
+  residents, and births and deaths per year; a dwelling has its residents (a stat with a graph, shown underlined,
+  switches the graph when you click it; the time axis has dashed marks at round days or years). Stats that rise and
+  fall show their lowest and highest in parentheses, and births and deaths show the yearly rate (/yr); people link to their mother, father, children and home.
 - **Record:** the event log (births, deaths, arrivals and other happenings in the system you watch).
 - **Settings:** skin, content pack, and optional feature sets.
 
