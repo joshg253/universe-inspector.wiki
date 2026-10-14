@@ -21,8 +21,9 @@ settlement to see its district, and a dwelling or person to open their record. B
 - Hovering a building or a settlement shows a card (kind, size, residents, when it was built). The structure list sorts
   by Name or State when you click a column header; the Record tab's event log can show one kind of event only. The seed,
   view and selection are kept in the address bar, so a reload or a shared link opens the same place (not the same time: use the Year field).
-- A settlement's Results also show its age-and-sex pyramid.
-- A district map has a color legend in its corner. On a narrow screen (a phone) the map comes first, the controls below.
+- A settlement's Results also show its age-and-sex pyramid. A person's Results show a **family tree** by generation (grandparents to grandchildren, siblings and the other parents of their children); click a box to go there.
+- Under a graph, **Running average** draws the trailing average as a dashed line. The population graph also carries the average age (dotted, scale on the right).
+- A district map has a color legend in its corner and a **By kind / By age / By occupancy** menu by the zoom buttons that recolors the buildings (also `&lens=age` or `&lens=fill` in the address). On a narrow screen (a phone) the map comes first, the controls below.
 - The zoom, inspect, step and speed buttons stay visible under every tab.
 - Drag the splitter between the left panel and the map to resize; double-click it to reset.
 
