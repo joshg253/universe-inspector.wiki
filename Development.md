@@ -17,8 +17,8 @@ for that one process. A dev container is in `.devcontainer/`.
 
 ## Checks
 
-Run `npm test` and `npm run build` before committing. CI runs both on every push and merge request
-(`.gitlab-ci.yml`), plus an advisory `npm audit`. Keep the CI image's Node major in step with `.nvmrc`.
+Run `npm test` and `npm run build` before committing. CI runs both on pushes to `main` and on pull requests
+(`.github/workflows/ci.yml`), plus an advisory `npm audit`. CI takes its Node version from `.nvmrc`.
 
 ## Screenshots
 
@@ -36,25 +36,27 @@ of the active panel. See [Using the inspector](Using-the-Inspector) for the URL 
 Node is pinned to the current LTS line (`.nvmrc` + `engines`) and dependencies are exact versions
 (`.npmrc` has `save-exact`). Upgrade for a concrete reason only.
 
-## Issues and merge requests
+## Issues and pull requests
 
 Bugs are reported and fixed in the working session. When a fix is ready it becomes one Issue, one branch and one
-merge request, so the tracker reads cleanly. `scripts/gl.mjs` drives GitLab with no extra install:
+pull request, so the tracker reads cleanly. The GitHub CLI drives it:
 
 ```
-scripts\run.cmd node scripts\gl.mjs issue   --title "..." --body-file body.md
-scripts\run.cmd node scripts\gl.mjs mr      --title "..." --source fix/slug --body-file body.md
-scripts\run.cmd node scripts\gl.mjs status                # latest pipeline, failed job logs
-scripts\run.cmd node scripts\gl.mjs notes   --mr 12       # review comments
+gh issue create --title "..." --body-file body.md
+gh pr create    --title "..." --body-file body.md --head fix/slug
+gh pr checks                       # status of the checks on the current branch
+gh run view --log-failed           # logs of a failed run
+gh pr view --comments              # review comments
 ```
 
-It reads `GITLAB_TOKEN` (a project access token with the `api` scope) from the environment. It cannot merge.
+`gh` keeps its login in the OS keyring (or `GH_TOKEN` in the environment). Nothing in the repository merges for you.
 
 When a change is ready, one "push" runs the whole sequence: tests and docs updated, a fresh-context AI reviewer
 (it sees the diff and the rules, not the working session) reviews the branch, then the Issue, branch, signed commit,
-merge request and Wiki commit. The MR says it was AI-reviewed: a second pair of eyes, not an external audit.
+pull request and Wiki commit. The PR says it was AI-reviewed: a second pair of eyes, not an external audit.
+The project moved from GitLab in October 2026; its earlier Issues and merge requests stay on GitLab.
 
 ## Commits and merging
 
-Commits are SSH-signed. Keep merge requests small and single-purpose. Merging is the owner's call.
+Commits are SSH-signed. Keep pull requests small and single-purpose. Merging is the owner's call.
 Never put tokens or keys in the repository.
