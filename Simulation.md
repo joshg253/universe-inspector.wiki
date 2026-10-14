@@ -21,7 +21,8 @@ population shown is the people the district holds, the same number on the planet
 Every district has a plaza and hall at the centre. Temperate worlds sometimes have a river, and roads cross it as
 bridges. Nearly all of the district is divided into plots, drawn as faint dashed edges: tiny downtown, larger toward the edge, huge in
 the country. A building stands in each of most town plots, and a few huge plots hold a farmstead. Some plots are cleared
-and built on only years later, so a town fills in over centuries. Every building has an entrance (a light mark on the
+and built on only years later, so a town fills in over centuries. Some plots stay in reserve and are built when the town's homes are full and cannot grow, so a thriving town can fill all its ground.
+A place can also decline (its land gives out): no new households, fewer births, empty homes fall into ruin, and a plague year can take a third of the people. Some districts die out entirely. Every building has an entrance (a light mark on the
 edge that faces the plaza or a street); a building with no street beside it gets a footpath, a lighter track, to the
 nearest street, across the river on a bridge if it must (a building nothing can reach is not built). The style comes from the seed; skins and packs only change how it looks.
 
