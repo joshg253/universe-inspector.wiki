@@ -39,6 +39,7 @@ at each birth, and the mother under 50. Workplaces (works, mills, quarries, dock
 
 | Rule | Note |
 |---|---|
+| Ages | six rungs (0 to 5), no skipping; a settlement starts at rung 0 or 1 (seed) and moves up once its needs stand: people, shops, workplaces and later works (12 people and a shop; 30, a shop and a workplace; 70, 2 shops, 2 workplaces; 130, 3 shops, 3 workplaces, a works; 220, 4 shops, 4 workplaces, 2 works), plus 6 to 8 buildings finished during the current rung itself (what stood at tick 0 counts for the start rung), not just older ones. Towns that never get them stall; few reach rung 5, since shops and works come only from the layout's reserve plots. Mills and quarries are built from rung 1, docks from 2, works from 3: until then the plot is a reserve, then started at 4% a week. Stand-in: the thresholds; later a catalog of key buildings |
 | Mills, quarries and docks | weight timber, stone or fish level (0 to 3) x (2 + 5d), docks x (2 + 4d), d = distance from the center as a share of the town radius; none where the level is 0. Stand-in: industry from the catchment's resources and trade |
 | Farmsteads follow soil | number of farmsteads 3 + 0.9R scaled by 0.4 + 0.3 x soil level, none without soil. Stand-in: crop yield and land use by soil |
 | Food | food = (0.5 soil + 0.3 fish + 0.2 x the larger of fresh water and 0.6 x salt water) / 3 (0..1); births, arriving households and new-build starts scale by 0.55 + 0.45 x food. Stand-in: carrying capacity from real crop and catch stocks |
