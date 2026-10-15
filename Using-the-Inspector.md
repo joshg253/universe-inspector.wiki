@@ -16,7 +16,7 @@ settlement to see its district, and a dwelling or person to open their record. B
   Results then describes the thing you are looking at.
 - Space pause/resume (at the first speed), `.` step, Backspace zoom out, `i` inspect the selection, Left and Right
   select the previous or next item at this level (the picker at the top of Status does the same), Enter zooms in.
-- **Year** and the slider under the speed buttons jump to any year, or scrub back and forward through what has run;
+- **Year** and the slider under the speed buttons jump to any year (a long jump is chained and shown as "Jumping to year N" while the settlements catch up; Stop ends it where it has got to, and Go, Step and the run speeds wait), or scrub back and forward through what has run;
   going back refolds the district from the start, so it shows exactly what watching would have.
 - Hovering a building, settlement, planet or system shows a card (a building: kind, size, residents, when it was built; a settlement: people and what lies around it; a planet: surface water; a system: star class and bodies). The structure list sorts
   by Name or State when you click a column header; the Record tab's event log can show one kind of event only. The seed,
