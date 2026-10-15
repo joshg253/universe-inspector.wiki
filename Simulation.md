@@ -18,7 +18,7 @@ population shown is the people the district holds, the same number on the planet
 | Street grid | medium to large | avenues and streets at irregular spacing |
 | Ring and spoke | medium to large | rings around the hall, spokes out from it |
 
-Every district has a plaza and hall at the centre. Temperate worlds sometimes have a river, and roads cross it as
+Every district has a plaza and hall at the centre. A district with fresh water nearby (a lake or river on the planet map) often has a river, and roads cross it as
 bridges. Nearly all of the district is divided into plots, drawn as faint dashed edges: tiny downtown, larger toward the edge, huge in
 the country. A building stands in each of most town plots, and a few huge plots hold a farmstead. Some plots are cleared
 and built on only years later, so a town fills in over centuries. Some plots stay in reserve and are built when the town's homes are full and cannot grow, so a thriving town can fill all its ground.

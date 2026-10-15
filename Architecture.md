@@ -3,7 +3,7 @@
 ## Layers
 
 ```
-src/core/      pure simulation: no DOM, no theme words
+src/core/      pure simulation: no DOM, no theme words (`resources.ts`: planet water, soil, timber, stone, and what a site has near it)
   rng.ts       seeded RNG and stateless value noise
   generate.ts  seed + path -> universe / system / body / site / record
   town.ts      district layout: streets, plaza, river, buildings
