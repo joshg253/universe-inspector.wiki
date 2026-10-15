@@ -33,12 +33,15 @@ this page changes with it. Sources are named from memory; check them before quot
 | One person | by headcount | Laslett's "solitary" |
 
 Parents are recorded only when they live in the same home (no ancestors before tick 0). Every parent was an adult
-at each birth, and the mother under 50. Works and the hall have no residents; shops hold the keeper's household.
+at each birth, and the mother under 50. Workplaces (works, mills, quarries, docks) and the hall have no residents; shops hold the keeper's household.
 
 ## Towns (`core/town.ts`)
 
 | Rule | Note |
 |---|---|
+| Mills, quarries and docks | weight timber, stone or fish level (0 to 3) x (2 + 5d), docks x (2 + 4d), d = distance from the center as a share of the town radius; none where the level is 0. Stand-in: industry from the catchment's resources and trade |
+| Farmsteads follow soil | number of farmsteads 3 + 0.9R scaled by 0.4 + 0.3 x soil level, none without soil. Stand-in: crop yield and land use by soil |
+| Food | food = (0.5 soil + 0.3 fish + 0.2 x the larger of fresh water and 0.6 x salt water) / 3 (0..1); births, arriving households and new-build starts scale by 0.55 + 0.45 x food. Stand-in: carrying capacity from real crop and catch stocks |
 | Shops near the centre, works toward the edge | Burgess-style zones, cheap version |
 | Dense near the centre, gardens inside, fields outside | von Thunen-like land use by distance |
 | Water | cells at or below sea level; a connected body of 90 or more cells is salt (sea), smaller ones are fresh (lakes); frozen worlds get liquid water too | stand-in | Closed basins, dead seas, rivers on the planet map |
