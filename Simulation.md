@@ -8,7 +8,7 @@ lit windows from the tick.
 
 ## Towns
 
-A settlement district is a 64x64 grid, generated from the seed and the settlement's size. The size picks the layout; the
+A settlement district starts as a 64x64 grid (it widens, see below), generated from the seed and the settlement's size. The size picks the layout; the
 population shown is the people the district holds, the same number on the planet list, the record and the map:
 
 | Style | Typical size | Shape |
@@ -21,7 +21,7 @@ population shown is the people the district holds, the same number on the planet
 Every district has a plaza and hall at the centre. A district with fresh water nearby (a lake or river on the planet map) often has a river, and roads cross it as
 bridges. Nearly all of the district is divided into plots, drawn as faint dashed edges: tiny downtown, larger toward the edge, huge in
 the country. A building stands in each of most town plots, and a few huge plots hold a farmstead (none where there is no soil). Beside the homes and shops, workplaces follow what lies around the town: a mill with timber, a quarry with stone, a dock with fish. Each settlement also has an age (named by the pack: Stone, Bronze, Iron... in the Medieval pack) that rises once the town has the people, shops and workplaces for it, and has built several new buildings in its current age (some stall); mills and quarries are built from the second age, docks from the third, works from the fourth. Poor land (little soil, fish and fresh water) slows births, arrivals and new building. Some plots are cleared
-and built on only years later, so a town fills in over centuries. Some plots stay in reserve and are built when the town's homes are full and cannot grow, so a thriving town can fill all its ground.
+and built on only years later, so a town fills in over centuries. Some plots stay in reserve and are built when the town's homes are full and cannot grow, so a thriving town can fill all its ground. A town that has used all its ground builds homes of its own on open ground (with a door and a footpath to the nearest street) and, with none left, widens its grid by 6 cells on every side, up to 160: the new ground gets irregular streets joined to the old ones (a bridge only where a river cuts them off), green patches, and the river carries on. Towns stop adding homes while more than 60% stand empty.
 A place can also decline (its land gives out): no new households, fewer births, empty homes fall into ruin, and a plague year can take a third of the people. Some districts die out entirely. Every building has an entrance (a light mark on the
 edge that faces the plaza or a street); a building with no street beside it gets a footpath, a lighter track, to the
 nearest street, across the river on a bridge if it must (a building nothing can reach is not built). The style comes from the seed; skins and packs only change how it looks.
