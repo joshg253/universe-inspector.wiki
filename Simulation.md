@@ -41,8 +41,8 @@ People are generated from the seed, then live from the tick:
   with. Nobody leaves behind their own children under 18. Partners sometimes move in from outside the district.
 - **New households:** young couples found a household in a vacant home, and now and then a household (a single adult,
   a couple, or a couple with children) arrives from outside and takes one. The more homes stand empty, the likelier
-  it is, and a district that has outgrown its starting population births and receives fewer, so a district settles
-  near its starting size instead of emptying out or running away.
+  it is, and a district that has outgrown its starting population (or what its farms feed, if more) births and receives fewer, so a district settles
+  near that size instead of emptying out or running away.
 - **Room:** a building holds at most 2 people plus one per two cells of footprint (3 for a small shed up to 10),
   and that limits births, moves and arriving households. A full home pushes its grown children out faster, and a
   home that stays full for a year (about one in seven ever does) takes one more cell of free ground beside it (never road, water, the plaza,
